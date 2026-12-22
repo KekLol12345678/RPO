@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Псевдоклассы</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        li:first-child {
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        li:last-child {
+            font-weight: bold;
+            color: #d9534f;
+        }
+
+        li:nth-child(3n) {
+            background: #e0eaff;
+        }
+
+        li:not(:first-child) {
+            border-top: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background: #f7f7f7;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        a[href$=".pdf"] {
+            color: #c44e52;
+            font-weight: bold;
+        }
+
+        input:focus {
+            border: 2px solid #4caf50;
+            outline: none;
+        }
+
+        input:required {
+            border-left: 4px solid #d9534f;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Псевдоклассы</h1>
+
+<ol>
+    <li>Пункт 1</li>
+    <li>Пункт 2</li>
+    <li>Пункт 3</li>
+    <li>Пункт 4</li>
+    <li>Пункт 5</li>
+    <li>Пункт 6</li>
+</ol>
+
+<table border="1">
+    <tr><th>Заголовок 1</th><th>Заголовок 2</th></tr>
+    <tr><td>Текст 1</td><td>Текст 2</td></tr>
+    <tr><td>Текст 3</td><td>Текст 4</td></tr>
+    <tr><td>Текст 5</td><td>Текст 6</td></tr>
+    <tr><td>Текст 7</td><td>Текст 8</td></tr>
+    <tr><td>Текст 9</td><td>Текст 10</td></tr>
+</table>
+
+<p>
+    <a href="about.html">Внутренняя ссылка</a><br>
+    <a href="https://stepik.org">Внешняя ссылка</a><br>
+    <a href="document.pdf">Ссылка на PDF</a>
+</p>
+
+<form>
+    <p><label>Текстовое поле: <input type="text"></label></p>
+    <p><label>Email: <input type="email" required></label></p>
+    <p><button type="submit">Отправить</button></p>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+dna_sequence = input("Введите последовательность ДНК: ")
+upper_sequence = dna_sequence.upper()
+
+length = len(upper_sequence)
+
+a_count = upper_sequence.count("A")
+t_count = upper_sequence.count("T")
+g_count = upper_sequence.count("G")
+c_count = upper_sequence.count("C")
+
+print("\n=== Анализ последовательности ДНК ===")
+print(f"\nПоследовательность в верхнем регистре: {upper_sequence}")
+print("\nПодсчёт нуклеотидов:")
+print(f"A: {a_count}")
+print(f"T: {t_count}")
+print(f"G: {g_count}")
+print(f"C: {c_count}")
+print(f"\nОбщая длина: {length} нуклеотидов")
+print(f"Процент A: {a_count / length * 100:.2f}%")
+print(f"Процент T: {t_count / length * 100:.2f}%")
+print(f"Процент G: {g_count / length * 100:.2f}%")
+print(f"Процент C: {c_count / length * 100:.2f}%")

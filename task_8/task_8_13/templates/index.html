@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анализ student_task</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Анализ student_task</h1>
+    <p>Интерактивный дашборд</p>
+</header>
+
+<div class="layout">
+    <aside class="controls">
+        <h2>Статистика</h2>
+        <button class="action-btn" data-action="value" data-endpoint="mean">Среднее</button>
+        <button class="action-btn" data-action="value" data-endpoint="median">Медиана</button>
+        <button class="action-btn" data-action="value" data-endpoint="total">Количество</button>
+
+        <h2>Графики</h2>
+        <button class="action-btn" data-action="chart" data-kind="histogram">Распределение цен</button>
+        <button class="action-btn" data-action="chart" data-kind="bars">Средняя цена по товарам</button>
+
+        <button class="action-btn clear" id="clear-btn">Очистить</button>
+    </aside>
+
+    <main id="result-area">
+        <p class="placeholder">Нажмите кнопку слева</p>
+    </main>
+</div>
+
+<footer>
+    <p>© 2026</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

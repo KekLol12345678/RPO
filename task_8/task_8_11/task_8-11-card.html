@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка товара</title>
+    <style>
+        /* Базовые стили страницы */
+        body {
+            font-family: "Arial", "Helvetica", sans-serif;
+            background: #f7f7f7;
+            color: #222;
+            line-height: 1.5;
+        }
+
+        /* Общий стиль карточки */
+        .card {
+            border: 1px solid #ccc;
+            padding: 16px;
+            background: #fff;
+        }
+
+        /* Несколько селекторов через запятую */
+        h1, h2, h3 {
+            color: #2e7d32;
+        }
+
+        /* Два класса на одном элементе */
+        .card.product {
+            border-radius: 8px;
+        }
+
+        /* Шорткат padding с 4 значениями */
+        .card.product {
+            padding: 16px 24px 20px 24px;
+        }
+
+        /* Шорткат border */
+        .btn {
+            border: 2px solid #2e7d32;
+            padding: 8px 16px;
+            background: #4caf50;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        /* Класс для цены */
+        .price {
+            color: #d9534f;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card product">
+    <h2>Название товара</h2>
+    <p class="description">Текст 1.</p>
+    <p class="price">1500 ₽</p>
+    <button class="btn btn-primary">Купить</button>
+</div>
+
+</body>
+</html>
