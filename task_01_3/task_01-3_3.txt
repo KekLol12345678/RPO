@@ -1,0 +1,12 @@
+	inet 127.0.0.1 netmask 0xff000000 
+	inet 172.20.10.3 netmask 0xfffffff0 broadcast 172.20.10.15
+PING google.com (172.253.154.139): 56 data bytes
+64 bytes from 172.253.154.139: icmp_seq=0 ttl=101 time=106.690 ms
+64 bytes from 172.253.154.139: icmp_seq=1 ttl=101 time=85.313 ms
+64 bytes from 172.253.154.139: icmp_seq=2 ttl=101 time=81.654 ms
+64 bytes from 172.253.154.139: icmp_seq=3 ttl=101 time=71.168 ms
+64 bytes from 172.253.154.139: icmp_seq=4 ttl=101 time=93.086 ms
+
+--- google.com ping statistics ---
+5 packets transmitted, 5 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 71.168/87.582/106.690/11.875 ms

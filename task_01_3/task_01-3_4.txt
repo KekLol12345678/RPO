@@ -1,0 +1,122 @@
+-rw-r--r--@ 1 mac  staff   1,8G 12 июн  2026 /Users/mac/Downloads/14625.mp4
+-rw-r--r--@ 1 mac  staff   1,8G 12 июн  2026 /Users/mac/Downloads/14568.mp4
+-rw-r--r--@ 1 mac  staff   605M 22 дек 02:29 /Users/mac/Downloads/Docker.dmg
+-rw-r--r--@ 1 mac  staff   324M 24 фев  2022 /Users/mac/Downloads/FadetoBlackANeroWolfeMystery_ep7.aax
+-rw-r--r--@ 1 mac  staff   275M 16 дек 03:45 /Users/mac/Downloads/fiji-macosx-20170530.dmg
+-rw-r--r--@ 1 mac  staff   217M 18 авг  2023 /Users/mac/Downloads/googlechrome.dmg
+-rw-r--r--@ 1 mac  staff   207M 27 апр  2026 /Users/mac/Downloads/pgadmin4-7.8-x86_64.dmg
+-rw-r--r--@ 1 mac  staff   188M  4 ноя 18:22 /Users/mac/Downloads/Yandex (5).dmg
+-rw-r--r--@ 1 mac  staff   178M 16 авг  2025 /Users/mac/Downloads/Yandex (4).dmg
+-rw-r--r--@ 1 mac  staff   178M 16 авг  2025 /Users/mac/Downloads/Yandex (3).dmg
+-rw-r--r--@ 1 mac  staff   178M 16 авг  2025 /Users/mac/Downloads/Yandex (1).dmg
+-rw-r--r--@ 1 mac  staff   175M 28 окт  2021 /Users/mac/Downloads/IMG_0874.MOV
+-rw-r--r--@ 1 mac  staff   171M  8 ноя  2021 /Users/mac/Downloads/IMG_1100.MOV
+-rw-r--r--@ 1 mac  staff   161M 16 авг  2025 /Users/mac/Downloads/Yandex (2).dmg
+-rw-r--r--@ 1 mac  staff   132M 16 авг  2025 /Users/mac/Downloads/yandex-browser-22-3-4.dmg
+-rwxr-xr-x@ 1 mac  staff   127M 16 авг  2022 /Users/mac/Downloads/Visual Studio Code.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework
+-rw-r--r--@ 1 mac  staff   127M 24 фев  2022 /Users/mac/Downloads/AnneofAvonleaAnneofGreenGablesPart2_ep5.aax
+-rw-r--r--@ 1 mac  staff   117M 26 апр  2026 /Users/mac/Downloads/Postgres-2.9.4-18.dmg
+-rw-r--r--@ 1 mac  staff   117M 24 фев  2022 /Users/mac/Downloads/AnneoftheIsland_ep5.aax
+-rw-r--r--@ 1 mac  staff   116M 28 окт  2021 /Users/mac/Downloads/IMG_0828.MOV
+-rw-r--r--@ 1 mac  staff   108M 20 май  2025 /Users/mac/Downloads/VSCode-darwin.zip
+-rw-r--r--@ 1 mac  staff   105M 28 окт  2021 /Users/mac/Downloads/IMG_0856.MOV
+-rw-r--r--@ 1 mac  staff   105M 26 апр  2022 /Users/mac/Downloads/Teams_osx.pkg
+-rw-r--r--@ 1 mac  staff   102M 28 окт  2021 /Users/mac/Downloads/IMG_0858.MOV
+-rw-r--r--@ 1 mac  staff   102M 22 май  2020 /Users/mac/Downloads/Yandex.dmg
+-rw-r--r--@ 1 mac  staff   100M 22 дек 03:43 /Users/mac/Downloads/dbeaver-ce-21.3.1-macos-x86_64.dmg
+-rw-r--r--@ 1 mac  staff    96M 18 ноя  2020 /Users/mac/Downloads/googlechrome-2.dmg
+-rw-r--r--@ 1 mac  staff    96M 11 дек  2020 /Users/mac/Downloads/googlechrome-3.dmg
+-rw-r--r--@ 1 mac  staff    89M 28 окт  2021 /Users/mac/Downloads/IMG_0826.MOV
+-rw-r--r--@ 1 mac  staff    69M  1 дек  2019 /Users/mac/Downloads/texmaker-5.0.3.dmg
+-rw-r--r--@ 1 mac  staff    66M  9 дек 16:27 /Users/mac/Downloads/SPAdes-4.3.0-Darwin-x86_64.tar.gz
+-rw-r--r--@ 1 mac  staff    63M 10 фев  2022 /Users/mac/Downloads/YandexDisk30.dmg
+-rw-r--r--@ 1 mac  staff    62M 22 мар  2024 /Users/mac/Downloads/ru.cryptopro.csp-cades-5.0.12998.dmg
+-rw-r--r--@ 1 mac  staff    62M 22 мар  2024 /Users/mac/Downloads/ru.cryptopro.csp-cades-5.0.12998 (2).dmg
+-rw-r--r--@ 1 mac  staff    62M 22 мар  2024 /Users/mac/Downloads/ru.cryptopro.csp-cades-5.0.12998 (1).dmg
+-rw-r--r--@ 1 mac  staff    62M 21 окт  2021 /Users/mac/Downloads/IMG_0600.MOV
+-rw-------@ 1 mac  staff    56M  8 ноя  2021 /Users/mac/Downloads/7083914778946299089.MP4
+-rw-r--r--@ 1 mac  staff    53M 28 окт  2021 /Users/mac/Downloads/IMG_0866.MOV
+-rw-r--r--@ 1 mac  staff    51M 16 окт  2021 /Users/mac/Downloads/IMG_0500.MOV
+-rw-r--r--@ 1 mac  staff    46M 25 мар  2025 /Users/mac/Downloads/Zoom (1).pkg
+-rw-r--r--@ 1 mac  staff    46M  9 дек 17:16 /Users/mac/Downloads/SRR36088197_2.fastq
+-rw-r--r--@ 1 mac  staff    46M  9 дек 17:13 /Users/mac/Downloads/SRR36088197_1.fastq
+-rw-r--r--@ 1 mac  staff    46M  3 авг  2022 /Users/mac/Downloads/The_Wolf_Wilder_by_Katherine_Rundell_reduced_size_1.docx
+-rw-r--r--@ 1 mac  staff    45M  9 дек 17:39 /Users/mac/Downloads/SRR36088197_2.par.fasta
+-rw-r--r--  1 mac  staff    45M  9 дек 17:39 /Users/mac/Downloads/SRR36088197_1.par.fasta
+-rw-r--r--@ 1 mac  staff    41M 11 дек  2020 /Users/mac/Downloads/43674_d7939a1bdca53922189ec2fe7ff665fb.pdf
+-rw-r--r--@ 1 mac  staff    38M 16 ноя  2020 /Users/mac/Downloads/Algebra_exam.pdf
+-rw-r--r--@ 1 mac  staff    37M 30 окт  2019 /Users/mac/Downloads/IMG_0638.mp4
+-rw-r--r--@ 1 mac  staff    37M  6 сен  2022 /Users/mac/Downloads/Telegram Desktop/The Wolf Wilder by Katherine Rundell reduced size 1 (2).pdf
+-rw-r--r--@ 1 mac  staff    36M 21 авг  2022 /Users/mac/Downloads/Telegram Desktop/The Wolf Wilder by Katherine Rundell reduced size 1.pdf
+-rw-r--r--@ 1 mac  staff    35M 31 окт  2021 /Users/mac/Downloads/IMG_0926.MOV
+-rw-r--r--@ 1 mac  staff    35M 30 дек  2019 /Users/mac/Downloads/Копия MyGrammarLab_C1_C2.pdf.download/Копия MyGrammarLab_C1_C2.pdf
+-rw-r--r--@ 1 mac  staff    34M  6 авг  2022 /Users/mac/Downloads/The_Wolf_Wilder_by_Katherine_Rundell_reduced_size_1.epub
+-rw-r--r--@ 1 mac  staff    33M  7 ноя  2021 /Users/mac/Downloads/IMG_1054.MOV
+-rw-r--r--@ 1 mac  staff    31M 10 окт  2022 /Users/mac/Downloads/893_merged.pdf
+-rw-r--r--@ 1 mac  staff    31M 10 окт  2022 /Users/mac/Downloads/893_merged (1).pdf
+-rw-r--r--@ 1 mac  staff    30M 28 окт  2021 /Users/mac/Downloads/IMG_0825.MOV
+-rw-r--r--@ 1 mac  staff    30M 17 окт  2021 /Users/mac/Downloads/IMG_0515.MOV
+-rw-r--r--@ 1 mac  staff    28M 28 окт  2021 /Users/mac/Downloads/IMG_0820.MOV
+-rwxr-xr-x@ 1 mac  staff    24M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/spades-core
+-rw-r--r--@ 1 mac  staff    24M 19 сен  2022 /Users/mac/Downloads/VisualStudioForMacInstaller__2af5c3f62c7f4367afa88cae453f9039.dmg
+-rw-r--r--@ 1 mac  staff    24M 15 авг  2022 /Users/mac/Downloads/The_Wolf_Wilder_by_Katherine_Rundell_reduced_size_1.pdf
+-rw-r--r--@ 1 mac  staff    23M 23 фев  2020 /Users/mac/Downloads/Cambridge Vocabulary for IELTS Advanced.PDF
+-rw-r--r--@ 1 mac  staff    22M 24 окт  2021 /Users/mac/Downloads/IMG_0696.mov
+-rw-r--r--@ 1 mac  staff    22M 12 окт  2021 /Users/mac/Downloads/IMG_0378.MOV
+-rw-r--r--@ 1 mac  staff    21M 22 окт  2021 /Users/mac/Downloads/IMG_3571.MOV
+-rw-r--r--@ 1 mac  staff    21M 12 авг  2022 /Users/mac/Downloads/Archive.zip
+-rw-r--r--@ 1 mac  staff    21M  7 окт  2021 /Users/mac/Downloads/IMG_0243.MOV
+-rw-r--r--@ 1 mac  staff    20M 22 июл  2021 /Users/mac/Downloads/Reverso.dmg
+-rw-r--r--@ 1 mac  staff    19M 28 окт  2021 /Users/mac/Downloads/IMG_0813.MOV
+-rw-r--r--@ 1 mac  staff    19M  7 ноя  2021 /Users/mac/Downloads/IMG_1084.MOV
+-rw-r--r--@ 1 mac  staff    19M  7 июн  2020 /Users/mac/Downloads/Zoom-2.pkg
+-rw-r--r--@ 1 mac  staff    19M  4 ноя 19:11 /Users/mac/Downloads/RutokenConnect.pkg
+-rw-r--r--@ 1 mac  staff    18M 24 мар  2023 /Users/mac/Downloads/Telegram Desktop/230225_b22_slides.ru.pdf
+-rw-r--r--@ 1 mac  staff    18M  8 авг  2022 /Users/mac/Downloads/uchebnik-anglijskogo-jaz_-v-2-h-ch_-chast2_bonk-lukjanova-pamuhina_2001-511s.pdf
+-rw-r--r--@ 1 mac  staff    18M  8 авг  2022 /Users/mac/Downloads/The Wolf Wilder by Katherine Rundell (reduced size) (1).pdf
+-rw-r--r--@ 1 mac  staff    17M 28 окт  2021 /Users/mac/Downloads/IMG_0812.MOV
+-rw-r--r--@ 1 mac  staff    17M 21 окт  2022 /Users/mac/Downloads/паспорт1 _паспорт2_merged.pdf
+-rw-r--r--@ 1 mac  staff    17M 16 авг  2022 /Users/mac/Downloads/Visual Studio Code.app/Contents/Resources/app/node_modules.asar
+-rw-r--r--@ 1 mac  staff    17M 16 окт  2021 /Users/mac/Downloads/IMG_0501.MOV
+-rwxr-xr-x@ 1 mac  staff    16M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/spades-gmapper
+-rw-r--r--@ 1 mac  staff    16M 28 окт  2021 /Users/mac/Downloads/IMG_0854.MOV
+-rw-r--r--@ 1 mac  staff    16M 20 ноя  2019 /Users/mac/Downloads/mactex-20190508.pkg.download/mactex-20190508.pkg
+-rw-r--r--@ 1 mac  staff    16M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/share/spades/sewage/usher_barcodes.csv
+-rwxr-xr-x@ 1 mac  staff    15M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/splitter
+-rw-r--r--@ 1 mac  staff    15M 20 апр  2022 /Users/mac/Downloads/23516_ca5f836e5e0041dc600d72a11bbc5434.pdf
+-rw-r--r--@ 1 mac  staff    15M  8 авг  2022 /Users/mac/Downloads/The-Wolf-Wilder-by-Katherine-Rundell-_reduced-size_-_1_.epub
+-rw-r--r--@ 1 mac  staff    15M  6 авг  2022 /Users/mac/Downloads/The_Wolf_Wilder_by_Katherine_Rundell_reduced_size_2.epub
+-rw-r--r--@ 1 mac  staff    15M  6 авг  2022 /Users/mac/Downloads/The_Wolf_Wilder_by_Katherine_Rundell_reduced_size_2 (1).epub
+-rw-r--r--@ 1 mac  staff    15M  6 авг  2022 /Users/mac/Downloads/The_Wolf_Wilder_by_Katherine_Rundell_reduced_size_1 (1).epub
+-rwxr-xr-x@ 1 mac  staff    14M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/binspreader
+-rw-r--r--@ 1 mac  staff    14M 28 окт  2021 /Users/mac/Downloads/IMG_0867.MOV
+-rw-r--r--@ 1 mac  staff    14M 28 окт  2021 /Users/mac/Downloads/IMG_0862.MOV
+-rw-r--r--@ 1 mac  staff    14M 28 окт  2021 /Users/mac/Downloads/IMG_0814.MOV
+-rw-r--r--@ 1 mac  staff    14M  4 май  2020 /Users/mac/Downloads/Zoom.pkg.download/Zoom.pkg
+-rwxr-xr-x@ 1 mac  staff    13M 16 окт  2013 /Users/mac/Downloads/timer/timer.exe
+-rwxr-xr-x@ 1 mac  staff    13M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/spades-gbuilder
+-rw-r--r--@ 1 mac  staff    13M 28 окт  2021 /Users/mac/Downloads/IMG_0855.MOV
+-rw-r--r--@ 1 mac  staff    13M 28 окт  2021 /Users/mac/Downloads/IMG_0822.MOV
+-rw-r--r--@ 1 mac  staff    13M 16 окт  2021 /Users/mac/Downloads/IMG_0482.MOV
+-rw-r--r--@ 1 mac  staff    13M 10 окт  2022 /Users/mac/Downloads/Telegram Desktop/893.pdf
+-rw-r--r--@ 1 mac  staff    13M  9 дек 17:04 /Users/mac/Downloads/fastqc_v0.13.0.dmg
+-rw-r--r--@ 1 mac  staff    13M  7 окт  2021 /Users/mac/Downloads/IMG_0237.MOV
+-rwxr-xr-x@ 1 mac  staff    12M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/spaligner
+-rwxr-xr-x@ 1 mac  staff    12M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/spades-read-filter
+-rwxr-xr-x@ 1 mac  staff    12M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/spades-kmer-estimating
+-rwxr-xr-x@ 1 mac  staff    12M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/spades-ionhammer
+-rw-r--r--@ 1 mac  staff    12M 31 авг  2021 /Users/mac/Downloads/63908_dfb4e30fe9955a5a2a6ac19c2950cd30.pdf
+-rw-r--r--@ 1 mac  staff    12M 19 мар  2020 /Users/mac/Downloads/Zoom.pkg
+-rw-r--r--@ 1 mac  staff    12M 12 окт  2021 /Users/mac/Downloads/IMG_0377.MOV
+-rw-r--r--@ 1 mac  staff    12M 10 окт  2022 /Users/mac/Downloads/Telegram Desktop/950.pdf
+-rw-r--r--@ 1 mac  staff    12M  7 окт  2021 /Users/mac/Downloads/IMG_0261.MOV
+-rwxr-xr-x@ 1 mac  staff    11M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/spades-kmercount
+-rwxr-xr-x@ 1 mac  staff    11M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/spades-corrector-core
+-rw-r--r--@ 1 mac  staff    11M 29 июл  2022 /Users/mac/Downloads/Visual Studio Code.app/Contents/Resources/app/extensions/node_modules/typescript/lib/tsserver.js
+-rw-r--r--@ 1 mac  staff    11M 16 авг  2022 /Users/mac/Downloads/Visual Studio Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js
+-rw-r--r--@ 1 mac  staff    11M  7 ноя  2021 /Users/mac/Downloads/IMG_1088.MOV
+-rw-r--r--@ 1 mac  staff    11M  7 окт  2021 /Users/mac/Downloads/IMG_0262.MOV
+-rwxr-xr-x@ 1 mac  staff    10M 14 июн  2026 /Users/mac/Downloads/SPAdes-4.3.0-Darwin/bin/spades-convert-bin-to-fasta
+-rw-r--r--@ 1 mac  staff    10M 29 июл  2022 /Users/mac/Downloads/Visual Studio Code.app/Contents/Resources/app/extensions/node_modules/typescript/lib/typescript.js
+-rw-r--r--@ 1 mac  staff    10M 28 окт  2021 /Users/mac/Downloads/IMG_0824.MOV
+-rw-r--r--@ 1 mac  staff    10M 20 апр  2020 /Users/mac/Downloads/unetbootin-mac-677.dmg
